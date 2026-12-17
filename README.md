@@ -58,36 +58,36 @@ The sector is **moderately fragmented**: while entrenched enterprise leaders (Co
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
-- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub_Stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
   Unified open-source metadata platform and data catalog featuring automated schema ingestion, column-level lineage, PII classification, data quality tests, and role-based governance workflows.
 
-- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub_Stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
   Extensible metadata and data governance platform originally built at LinkedIn providing real-time metadata change events, end-to-end lineage, ownership tracking, and governance assertions.
 
-- **[Great Expectations](https://github.com/great-expectations/great_expectations)** [![GitHub stars](https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white)](https://github.com/great-expectations/great_expectations/stargazers)  
+- **[Great Expectations](https://github.com/great-expectations/great_expectations)** [![GitHub_Stars](https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white)](https://github.com/great-expectations/great_expectations/stargazers)  
   Leading open-source Python framework for data quality validation, schema assertions, and automated data documentation to enforce governance contracts across pipelines.
 
-- **[Amundsen](https://github.com/amundsen-io/amundsen)** [![GitHub stars](https://img.shields.io/github/stars/amundsen-io/amundsen?style=social&color=white)](https://github.com/amundsen-io/amundsen/stargazers)  
+- **[Amundsen](https://github.com/amundsen-io/amundsen)** [![GitHub_Stars](https://img.shields.io/github/stars/amundsen-io/amundsen?style=social&color=white)](https://github.com/amundsen-io/amundsen/stargazers)  
   Open-source data discovery and metadata engine developed at Lyft for indexing database tables, surfacing popularity scores, assigning data owners, and documenting schemas.
 
-- **[Apache Gravitino](https://github.com/apache/gravitino)** [![GitHub stars](https://img.shields.io/github/stars/apache/gravitino?style=social&color=white)](https://github.com/apache/gravitino/stargazers)  
+- **[Apache Gravitino](https://github.com/apache/gravitino)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/gravitino?style=social&color=white)](https://github.com/apache/gravitino/stargazers)  
   High-performance, geo-distributed, and federated metadata lake managing relational, lakehouse, and messaging metadata in one unified governance plane.
 
-- **[OpenLineage](https://github.com/OpenLineage/OpenLineage)** [![GitHub stars](https://img.shields.io/github/stars/OpenLineage/OpenLineage?style=social&color=white)](https://github.com/OpenLineage/OpenLineage/stargazers)  
+- **[OpenLineage](https://github.com/OpenLineage/OpenLineage)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenLineage/OpenLineage?style=social&color=white)](https://github.com/OpenLineage/OpenLineage/stargazers)  
   Open standard for metadata and data lineage collection, enabling standardized tracking of datasets, jobs, and runs across databases and orchestrators.
 
-- **[Soda Core](https://github.com/sodadata/soda-core)** [![GitHub stars](https://img.shields.io/github/stars/sodadata/soda-core?style=social&color=white)](https://github.com/sodadata/soda-core/stargazers)  
+- **[Soda Core](https://github.com/sodadata/soda-core)** [![GitHub_Stars](https://img.shields.io/github/stars/sodadata/soda-core?style=social&color=white)](https://github.com/sodadata/soda-core/stargazers)  
   Open-source data quality and contract testing CLI/SDK using SodaCL (Soda Checks Language) to validate freshness, schema, and integrity across SQL databases.
 
-- **[Marquez](https://github.com/MarquezProject/marquez)** [![GitHub stars](https://img.shields.io/github/stars/MarquezProject/marquez?style=social&color=white)](https://github.com/MarquezProject/marquez/stargazers)  
+- **[Marquez](https://github.com/MarquezProject/marquez)** [![GitHub_Stars](https://img.shields.io/github/stars/MarquezProject/marquez?style=social&color=white)](https://github.com/MarquezProject/marquez/stargazers)  
   Open-source metadata server and reference implementation of OpenLineage for collecting, aggregating, and visualizing ecosystem-wide data lineage.
 
-- **[Apache Atlas](https://github.com/apache/atlas)** [![GitHub stars](https://img.shields.io/github/stars/apache/atlas?style=social&color=white)](https://github.com/apache/atlas/stargazers)  
+- **[Apache Atlas](https://github.com/apache/atlas)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/atlas?style=social&color=white)](https://github.com/apache/atlas/stargazers)  
   Scalable metadata management and governance framework enabling organizations to build catalogs of data assets, classify sensitive fields, track lineage, and enforce lifecycle policies.
 
-- **[Apache Ranger](https://github.com/apache/ranger)** [![GitHub stars](https://img.shields.io/github/stars/apache/ranger?style=social&color=white)](https://github.com/apache/ranger/stargazers)  
+- **[Apache Ranger](https://github.com/apache/ranger)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/ranger?style=social&color=white)](https://github.com/apache/ranger/stargazers)  
   Comprehensive open-source security and governance framework for managing centralized fine-grained access policies, dynamic column masking, row-level filtering, and audit logging.
 
 ---
