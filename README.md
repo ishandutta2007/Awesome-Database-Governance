@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas Governance & Data Federation](https://mongodb.com)**  
-
-  Integrated governance capabilities within MongoDB Atlas offering schema validation rules, role-based access control (RBAC), comprehensive database auditing, and federated data governance across multi-cloud clusters.
-
-
-
-- **[Atlan](https://atlan.com)**  
-
-  Active metadata platform and modern data catalog providing automated column-level lineage, business glossaries, PII classification, and collaborative data governance workflows across databases and BI tools.
-
-
-
-- **[Alation](https://alation.com)**  
-
-  Enterprise data intelligence platform combining machine-learning-powered data cataloging, query log analysis, data stewardship workflows, and active policy enforcement for database ecosystems.
-
-
-
-- **[Collibra](https://collibra.com)**  
-
-  End-to-end enterprise data intelligence and governance cloud offering business glossaries, data lineage, privacy governance, data quality rules, and regulatory compliance workflows.
-
-
-
-- **[Immuta](https://immuta.com)**  
-
-  Cloud data access governance platform that automates sensitive data discovery, attribute-based access control (ABAC), dynamic data masking, and real-time policy enforcement across cloud databases.
-
-
-
-- **[Cyral](https://cyral.com)**  
-
-  Stateless database security and governance control plane delivering identity-aware access policies, fine-grained query auditing, and dynamic masking without requiring database or application changes.
-
-
-
-- **[Secoda](https://secoda.co)**  
-
-  AI-powered data discovery, cataloging, lineage, and documentation workspace designed to centralize database schema metadata, ownership, and governance rules for data teams.
-
-
-
-- **[Privacera](https://privacera.com)**  
-
-  Unified data access governance platform built on Apache Ranger, extending centralized fine-grained access control, encryption, and masking across hybrid and multi-cloud data stores.
-
-
-
-- **[BigID](https://bigid.com)**  
-
-  Data intelligence and governance platform specializing in ML-driven sensitive data discovery, automated cataloging, retention policy management, and privacy governance across databases.
-
-
-
-- **[OneTrust Data Governance](https://onetrust.com)**  
-
-  Enterprise governance and privacy platform enabling automated metadata discovery, data classification, retention scheduling, and regulatory policy enforcement across structured data repositories.
+| Product | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[MongoDB Atlas Governance & Data Federation](https://mongodb.com)** | Integrated governance capabilities within MongoDB Atlas offering schema validation rules, role-based access control (RBAC), comprehensive database auditing, and federated data governance across multi-cloud clusters. | **$8/month** (Flex tier, $0.011/hr, capped at $30/mo); **$56.94/month** (M10 Dedicated, $0.08/hr) | **Free forever (M0 cluster):** 512 MB storage, shared RAM/vCPU, 100 CRUD ops/sec, 500 concurrent connections, 10 GB/7-day network transfer |
+| **[Atlan](https://atlan.com)** | Active metadata platform and modern data catalog providing automated column-level lineage, business glossaries, PII classification, and collaborative data governance workflows across databases and BI tools. | **$100,000–$120,000/year** (entry-level enterprise contracts / cloud marketplace baseline) | **Free trial only:** 14–30 day guided Proof of Concept (PoC) / trial via sales |
+| **[Alation](https://alation.com)** | Enterprise data intelligence platform combining machine-learning-powered data cataloging, query log analysis, data stewardship workflows, and active policy enforcement for database ecosystems. | **$60,000/year** (AWS Marketplace core catalog baseline; full deployments ~$150,000+/year) | **No self-serve free tier or trial:** Guided Proof of Concept (PoC) / demo available via sales |
+| **[Collibra](https://collibra.com)** | End-to-end enterprise data intelligence and governance cloud offering business glossaries, data lineage, privacy governance, data quality rules, and regulatory compliance workflows. | **$170,000/year** (AWS Marketplace baseline subscription; ~$155,000+ first-year entry) | **No self-serve free tier or trial:** Private consultation and custom enterprise demo via sales |
+| **[Immuta](https://immuta.com)** | Cloud data access governance platform that automates sensitive data discovery, attribute-based access control (ABAC), dynamic data masking, and real-time policy enforcement across cloud databases. | **$96,000/year** (AWS Marketplace baseline for 960 Immuta Units) | **Free trial only:** Guided free trial / Proof of Concept (PoC) via sales or AWS Marketplace |
+| **[Cyral](https://cyral.com)** | Stateless database security and governance control plane delivering identity-aware access policies, fine-grained query auditing, and dynamic masking without requiring database or application changes. | **$50/identity/month** (entry-level access tier) | **Free trial only:** Time-limited free trial / PoC available via sales or partner channels |
+| **[Secoda](https://secoda.co)** | AI-powered data discovery, cataloging, lineage, and documentation workspace designed to centralize database schema metadata, ownership, and governance rules for data teams. | **$50–$250/month** (legacy self-serve benchmark; current Core/Premium/Enterprise plans are quote-based) | **No free tier:** Legacy free plan (1 editor, 1 integration) discontinued; guided demo/trial via sales |
+| **[Privacera](https://privacera.com)** | Unified data access governance platform built on Apache Ranger, extending centralized fine-grained access control, encryption, and masking across hybrid and multi-cloud data stores. | **$100,000/year** (AWS Marketplace Starter / base enterprise pack estimate) | **Free trial only:** PrivaceraCloud test-drive / trial available via website or AWS Marketplace |
+| **[BigID](https://bigid.com)** | Data intelligence and governance platform specializing in ML-driven sensitive data discovery, automated cataloging, retention policy management, and privacy governance across databases. | **$25,000–$35,000/year** (entry-level scope; enterprise rollouts $75,000–$300,000+/year) | **No self-serve free tier or trial:** Guided PoC / pilot program available via sales or AWS Marketplace |
+| **[OneTrust Data Governance](https://onetrust.com)** | Enterprise governance and privacy platform enabling automated metadata discovery, data classification, retention scheduling, and regulatory policy enforcement across structured data repositories. | **$10,000/year** (entry-level platform minimum, plus ~20–40% implementation fees) | **No self-serve free tier or trial:** Custom PoC via sales; standalone free cookie/opt-out tools only |
 
 
 
